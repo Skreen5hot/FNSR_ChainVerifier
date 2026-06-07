@@ -1,0 +1,2 @@
+{"kind":"demo","note":"record number 0","prev_hash":"0000000000000000000000000000000000000000000000000000000000000000","record_hash":"sha256:eb5e7d0bdcfae2c8980a351cdb5cb30a91fcdecdf71fe5c747d505f7e5ae0f18","record_id":"rec_0","seq":0}
+{"kind":"demo","note":"record number 1","prev_hash":"sha256:eb5e7d0bdcfae2c8980a351cdb5cb30a91fcdecdf71fe5c747d505f7e5ae0f18","record_id":"rec_1","seq":1}

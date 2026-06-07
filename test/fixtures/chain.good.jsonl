@@ -1,0 +1,4 @@
+{"kind":"demo","note":"record number 0","prev_hash":"0000000000000000000000000000000000000000000000000000000000000000","record_hash":"sha256:eb5e7d0bdcfae2c8980a351cdb5cb30a91fcdecdf71fe5c747d505f7e5ae0f18","record_id":"rec_0","seq":0}
+{"kind":"demo","note":"record number 1","prev_hash":"sha256:eb5e7d0bdcfae2c8980a351cdb5cb30a91fcdecdf71fe5c747d505f7e5ae0f18","record_hash":"sha256:87ae225ca59ac1ef5a68d08b6bd8b3af9c7c579d8d66d6523caa2e974c811bd6","record_id":"rec_1","seq":1}
+{"kind":"demo","note":"record number 2","prev_hash":"sha256:87ae225ca59ac1ef5a68d08b6bd8b3af9c7c579d8d66d6523caa2e974c811bd6","record_hash":"sha256:d47ab5351f57eda69d8872e9135a57007694f1bc917daa731604736332d847f7","record_id":"rec_2","seq":2}
+{"kind":"demo","note":"record number 3","prev_hash":"sha256:d47ab5351f57eda69d8872e9135a57007694f1bc917daa731604736332d847f7","record_hash":"sha256:0895c145562f47c3e41cffcc646d8d7f27b2891552eb88b199333ba51ba623c3","record_id":"rec_3","seq":3}
